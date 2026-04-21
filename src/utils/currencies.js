@@ -1,0 +1,25 @@
+export const DEFAULT_CURRENCY = 'USD';
+
+export const SUPPORTED_CURRENCIES = [
+  { code: 'USD', label: 'US dollar' },
+  { code: 'EUR', label: 'Euro' },
+  { code: 'GBP', label: 'British pound' },
+  { code: 'JPY', label: 'Japanese yen' },
+  { code: 'CAD', label: 'Canadian dollar' },
+  { code: 'AUD', label: 'Australian dollar' },
+  { code: 'CHF', label: 'Swiss franc' },
+  { code: 'INR', label: 'Indian rupee' },
+  { code: 'MXN', label: 'Mexican peso' },
+  { code: 'BRL', label: 'Brazilian real' },
+  { code: 'ZAR', label: 'South African rand' },
+  { code: 'SEK', label: 'Swedish krona' },
+  { code: 'NOK', label: 'Norwegian krone' },
+  { code: 'DKK', label: 'Danish krone' },
+  { code: 'PLN', label: 'Polish złoty' },
+  { code: 'CNY', label: 'Chinese yuan' },
+  { code: 'KRW', label: 'South Korean won' },
+  { code: 'SGD', label: 'Singapore dollar' },
+  { code: 'PHP', label: 'Philippine peso' },
+  { code: 'HKD', label: 'Hong Kong dollar' },
+  { code: 'NZD', label: 'New Zealand dollar' },
+];
